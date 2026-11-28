@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: taiwan-election-warroom
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: node --test
+    startCommand: node server.mjs
+    healthCheckPath: /healthz
+    autoDeployTrigger: off
+    envVars:
+      - key: HOST
+        value: 0.0.0.0
+      - key: NODE_ENV
+        value: production

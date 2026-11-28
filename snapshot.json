@@ -1,0 +1,413 @@
+{
+  "asOf": "2026-11-28T19:07:00+08:00",
+  "source": "OpenData.vip 轉載中選會計票資料（網頁快照）",
+  "sourceUrl": "https://www.opendata.vip/tool/election2026",
+  "done": 8680,
+  "total": 18248,
+  "counties": [
+    {
+      "name": "臺北市",
+      "old": "蔣萬安",
+      "oldParty": "K",
+      "leader": "蔣萬安",
+      "party": "K",
+      "share": 53.75,
+      "progress": 53.8,
+      "margin": 60506,
+      "complete": false,
+      "done": 963,
+      "total": 1790,
+      "candidates": [
+        {
+          "number": 5,
+          "name": "蔣萬安",
+          "party": "K",
+          "votes": 400961
+        },
+        {
+          "number": 3,
+          "name": "沈伯洋",
+          "party": "D",
+          "votes": 340455
+        },
+        {
+          "number": 6,
+          "name": "唐新民",
+          "party": "O",
+          "votes": 1469
+        },
+        {
+          "number": 1,
+          "name": "郭璽",
+          "party": "O",
+          "votes": 1310
+        },
+        {
+          "number": 4,
+          "name": "蕭文乾",
+          "party": "O",
+          "votes": 1231
+        },
+        {
+          "number": 2,
+          "name": "林志成",
+          "party": "I",
+          "votes": 506
+        }
+      ]
+    },
+    {
+      "name": "新北市",
+      "old": "侯友宜",
+      "oldParty": "K",
+      "leader": "李四川",
+      "party": "K",
+      "share": 50.54,
+      "progress": 47.0,
+      "margin": 14928,
+      "complete": false,
+      "done": 1283,
+      "total": 2728,
+      "candidates": [
+        {
+          "number": 3,
+          "name": "李四川",
+          "party": "K",
+          "votes": 462448
+        },
+        {
+          "number": 1,
+          "name": "蘇巧慧",
+          "party": "D",
+          "votes": 447520
+        },
+        {
+          "number": 2,
+          "name": "蘇輝湟",
+          "party": "I",
+          "votes": 5066
+        }
+      ]
+    },
+    {
+      "name": "桃園市",
+      "old": "張善政",
+      "oldParty": "K",
+      "leader": "張善政",
+      "party": "K",
+      "share": 55.74,
+      "progress": 48.6,
+      "margin": 61763,
+      "complete": false,
+      "done": 719,
+      "total": 1479,
+      "candidates": [
+        {
+          "number": 2,
+          "name": "張善政",
+          "party": "K",
+          "votes": 299799
+        },
+        {
+          "number": 1,
+          "name": "黃世杰",
+          "party": "D",
+          "votes": 238036
+        }
+      ]
+    },
+    {
+      "name": "臺中市",
+      "old": "盧秀燕",
+      "oldParty": "K",
+      "leader": "何欣純",
+      "party": "D",
+      "share": 50.38,
+      "progress": 54.7,
+      "margin": 13143,
+      "complete": false,
+      "done": 1083,
+      "total": 1980,
+      "candidates": [
+        {
+          "number": 1,
+          "name": "何欣純",
+          "party": "D",
+          "votes": 392308
+        },
+        {
+          "number": 3,
+          "name": "江啟臣",
+          "party": "K",
+          "votes": 379165
+        },
+        {
+          "number": 2,
+          "name": "洪麗華",
+          "party": "O",
+          "votes": 7267
+        }
+      ]
+    },
+    {
+      "name": "臺南市",
+      "old": "黃偉哲",
+      "oldParty": "D",
+      "leader": "陳亭妃",
+      "party": "D",
+      "share": 52.78,
+      "progress": 70.6,
+      "margin": 53263,
+      "complete": false,
+      "done": 1103,
+      "total": 1563,
+      "candidates": [
+        {
+          "number": 3,
+          "name": "陳亭妃",
+          "party": "D",
+          "votes": 339731
+        },
+        {
+          "number": 2,
+          "name": "謝龍介",
+          "party": "K",
+          "votes": 286468
+        },
+        {
+          "number": 4,
+          "name": "葉人文",
+          "party": "I",
+          "votes": 14068
+        },
+        {
+          "number": 1,
+          "name": "蕭燐洪",
+          "party": "O",
+          "votes": 3226
+        }
+      ]
+    },
+    {
+      "name": "高雄市",
+      "old": "陳其邁",
+      "oldParty": "D",
+      "leader": "賴瑞隆",
+      "party": "D",
+      "share": 53.12,
+      "progress": 72,
+      "margin": 75554,
+      "complete": false,
+      "done": 1505,
+      "total": 2089,
+      "candidates": [
+        {
+          "number": 5,
+          "name": "賴瑞隆",
+          "party": "D",
+          "votes": 531505
+        },
+        {
+          "number": 3,
+          "name": "柯志恩",
+          "party": "K",
+          "votes": 455951
+        },
+        {
+          "number": 1,
+          "name": "張靜",
+          "party": "O",
+          "votes": 4962
+        },
+        {
+          "number": 4,
+          "name": "洪方隆",
+          "party": "I",
+          "votes": 4409
+        },
+        {
+          "number": 2,
+          "name": "（2號候選人）",
+          "party": "I",
+          "votes": 3824
+        }
+      ]
+    },
+    {
+      "name": "基隆市",
+      "old": "謝國樑",
+      "oldParty": "K",
+      "leader": "謝國樑",
+      "party": "K",
+      "share": 50.22,
+      "progress": 39.2,
+      "margin": 977,
+      "complete": false
+    },
+    {
+      "name": "新竹市",
+      "old": "高虹安",
+      "oldParty": "T",
+      "leader": "高虹安",
+      "party": "I",
+      "share": 56.79,
+      "progress": 41.5,
+      "margin": 13643,
+      "complete": false
+    },
+    {
+      "name": "新竹縣",
+      "old": "楊文科",
+      "oldParty": "K",
+      "leader": "鄭朝方",
+      "party": "D",
+      "share": 51.3,
+      "progress": 12,
+      "margin": 1131,
+      "complete": false
+    },
+    {
+      "name": "苗栗縣",
+      "old": "鍾東錦",
+      "oldParty": "I",
+      "leader": "鍾東錦",
+      "party": "K",
+      "share": 62.99,
+      "progress": 33.9,
+      "margin": 19930,
+      "complete": false
+    },
+    {
+      "name": "彰化縣",
+      "old": "王惠美",
+      "oldParty": "K",
+      "leader": "陳素月",
+      "party": "D",
+      "share": 46.94,
+      "progress": 19.4,
+      "margin": 5581,
+      "complete": false
+    },
+    {
+      "name": "南投縣",
+      "old": "許淑華",
+      "oldParty": "K",
+      "leader": "許淑華",
+      "party": "K",
+      "share": 65.2,
+      "progress": 29.4,
+      "margin": 17409,
+      "complete": false
+    },
+    {
+      "name": "雲林縣",
+      "old": "張麗善",
+      "oldParty": "K",
+      "leader": "劉建國",
+      "party": "D",
+      "share": 49.44,
+      "progress": 32.9,
+      "margin": 472,
+      "complete": false
+    },
+    {
+      "name": "嘉義市",
+      "old": "黃敏惠",
+      "oldParty": "K",
+      "leader": "王美惠",
+      "party": "D",
+      "share": 52.81,
+      "progress": 58.4,
+      "margin": 7322,
+      "complete": false
+    },
+    {
+      "name": "嘉義縣",
+      "old": "翁章梁",
+      "oldParty": "D",
+      "leader": "蔡易餘",
+      "party": "D",
+      "share": 56.41,
+      "progress": 45.2,
+      "margin": 11139,
+      "complete": false
+    },
+    {
+      "name": "屏東縣",
+      "old": "周春米",
+      "oldParty": "D",
+      "leader": "周春米",
+      "party": "D",
+      "share": 61.6,
+      "progress": 24.2,
+      "margin": 19561,
+      "complete": false
+    },
+    {
+      "name": "宜蘭縣",
+      "old": "林姿妙",
+      "oldParty": "K",
+      "leader": "林國漳",
+      "party": "D",
+      "share": 52.81,
+      "progress": 24.3,
+      "margin": 3349,
+      "complete": false
+    },
+    {
+      "name": "花蓮縣",
+      "old": "徐榛蔚",
+      "oldParty": "K",
+      "leader": "游淑貞",
+      "party": "K",
+      "share": 39.33,
+      "progress": 29.9,
+      "margin": 870,
+      "complete": false
+    },
+    {
+      "name": "臺東縣",
+      "old": "饒慶鈴",
+      "oldParty": "K",
+      "leader": "吳秀華",
+      "party": "K",
+      "share": 63.23,
+      "progress": 25.8,
+      "margin": 5011,
+      "complete": false
+    },
+    {
+      "name": "澎湖縣",
+      "old": "陳光復",
+      "oldParty": "D",
+      "leader": "陳振中",
+      "party": "K",
+      "share": 41.27,
+      "progress": 57,
+      "margin": 1688,
+      "complete": false
+    },
+    {
+      "name": "金門縣",
+      "old": "陳福海",
+      "oldParty": "I",
+      "leader": "陳玉珍",
+      "party": "K",
+      "share": 64.22,
+      "progress": 72.3,
+      "margin": 10774,
+      "complete": false
+    },
+    {
+      "name": "連江縣",
+      "old": "王忠銘",
+      "oldParty": "K",
+      "leader": null,
+      "party": null,
+      "share": null,
+      "progress": 0,
+      "margin": null,
+      "complete": false
+    }
+  ]
+}
